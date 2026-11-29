@@ -500,6 +500,31 @@
 
 
 
+<section class="section" id="pro-trucker-product" style="padding-top:18px;padding-bottom:18px;">
+    <div style="max-width:1100px;margin:auto;padding:30px 24px;border-radius:20px;background:linear-gradient(135deg,#102f4d,#17618a);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;box-shadow:0 12px 30px rgba(11,58,104,.16);">
+        <div style="flex:1 1 520px;">
+            <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 أداة رقمية للسائق المحترف</div>
+            @if(app()->getLocale() === 'fr')
+                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
+                <p style="margin:0;color:#e6f0f7;">Organisez vos trajets, chargements, carburant, dépenses et entretien dans un seul outil pratique.</p>
+                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Téléchargement numérique · Prix : 9,99 $</p>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Acheter maintenant – 9,99 $</a>
+            @elseif(app()->getLocale() === 'es')
+                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
+                <p style="margin:0;color:#e6f0f7;">Organiza tus viajes, cargas, combustible, gastos y mantenimiento en una herramienta práctica.</p>
+                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Producto digital descargable · Precio: 9,99 $</p>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Comprar ahora – 9,99 $</a>
+            @else
+                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
+                <p style="margin:0;color:#e6f0f7;">نظّم رحلاتك وحمولاتك والوقود والمصاريف والصيانة في أداة عملية واحدة، صُممت لمساعدة سائقي الشاحنات على متابعة العمل والربح.</p>
+                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">منتج رقمي · السعر: 9.99 دولار</p>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">اشترِ الآن – 9.99 دولار</a>
+            @endif
+        </div>
+        <div style="flex:0 1 190px;text-align:center;font-size:82px;line-height:1;">📊🚚</div>
+    </div>
+</section>
+
 <section class="section academy-feature">
     <a class="academy-feature-link" href="/training" aria-label="Open the Professional Driver Academy">
         <img src="{{ asset('images/academy-training-banner.svg') }}" alt="شاحنة أوروبية داخل مركز تدريب مهني مع مدرب وسائق يتعلمان فحص الشاحنة">
