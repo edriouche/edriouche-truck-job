@@ -506,19 +506,40 @@
             <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 أداة رقمية للسائق المحترف</div>
             @if(app()->getLocale() === 'fr')
                 <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">Organisez vos trajets, chargements, carburant, dépenses et entretien dans un seul outil pratique.</p>
-                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Téléchargement numérique · Prix : 9,99 $</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Acheter maintenant – 9,99 $</a>
+                <p style="margin:0;color:#e6f0f7;">Un outil pratique pour garder vos informations de transport organisées, du départ jusqu’à la fin du trajet.</p>
+                <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
+                    <li>Enregistrer les trajets, les dates et les détails des chargements.</li>
+                    <li>Suivre les distances et les dépenses de carburant.</li>
+                    <li>Noter les frais liés au voyage et au travail.</li>
+                    <li>Garder une trace des opérations d’entretien du camion.</li>
+                    <li>Consulter les informations du trajet pour mieux suivre les résultats.</li>
+                </ul>
+                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Produit numérique · Prix : 9,99 $</p>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Voir le produit et acheter – 9,99 $</a>
             @elseif(app()->getLocale() === 'es')
                 <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">Organiza tus viajes, cargas, combustible, gastos y mantenimiento en una herramienta práctica.</p>
-                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Producto digital descargable · Precio: 9,99 $</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Comprar ahora – 9,99 $</a>
+                <p style="margin:0;color:#e6f0f7;">Una herramienta práctica para mantener organizada la información del transporte, desde la salida hasta el final del viaje.</p>
+                <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
+                    <li>Registrar viajes, fechas y detalles de las cargas.</li>
+                    <li>Hacer seguimiento de distancias y gastos de combustible.</li>
+                    <li>Anotar los gastos relacionados con cada viaje y trabajo.</li>
+                    <li>Llevar un registro de las tareas de mantenimiento del camión.</li>
+                    <li>Consultar la información del viaje para seguir sus resultados.</li>
+                </ul>
+                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Producto digital · Precio: 9,99 $</p>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Ver el producto y comprar – 9,99 $</a>
             @else
                 <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">نظّم رحلاتك وحمولاتك والوقود والمصاريف والصيانة في أداة عملية واحدة، صُممت لمساعدة سائقي الشاحنات على متابعة العمل والربح.</p>
+                <p style="margin:0;color:#e6f0f7;">أداة عملية تساعد سائق الشاحنة على تنظيم معلومات العمل والرجوع إليها، من بداية الرحلة إلى نهايتها.</p>
+                <ul style="margin:12px 0;padding-right:22px;color:#e6f0f7;">
+                    <li>تسجيل الرحلات والتواريخ وتفاصيل الحمولات.</li>
+                    <li>متابعة المسافات ومصاريف الوقود.</li>
+                    <li>تدوين مصاريف الرحلة والعمل.</li>
+                    <li>الاحتفاظ بسجل لأعمال صيانة الشاحنة.</li>
+                    <li>مراجعة بيانات الرحلة لمتابعة نتائج العمل.</li>
+                </ul>
                 <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">منتج رقمي · السعر: 9.99 دولار</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">اشترِ الآن – 9.99 دولار</a>
+                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">اطّلع على المنتج واشترِ الآن – 9.99 دولار</a>
             @endif
         </div>
         <div style="flex:0 1 190px;text-align:center;font-size:82px;line-height:1;">📊🚚</div>
