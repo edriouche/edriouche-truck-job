@@ -56,10 +56,24 @@ class InjectGoogleAnalytics
             return;
         }
 
+        var protocol = destination.protocol;
+        var isContactLink = ['mailto:', 'tel:'].includes(protocol)
+            || destination.hostname === 'wa.me'
+            || destination.hostname.endsWith('whatsapp.com');
+
+        if (isContactLink) {
+            window.gtag('event', 'contact_link_click', {
+                link_url: destination.href,
+                link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0, 100),
+                page_path: window.location.pathname,
+                transport_type: 'beacon'
+            });
+        }
+
         var currentHost = window.location.hostname;
         var isExternal = destination.hostname
             && destination.hostname !== currentHost
-            && !['mailto:', 'tel:'].includes(destination.protocol);
+            && !['mailto:', 'tel:'].includes(protocol);
 
         if (isExternal) {
             window.gtag('event', 'outbound_link_click', {
@@ -68,6 +82,14 @@ class InjectGoogleAnalytics
                 page_path: window.location.pathname,
                 transport_type: 'beacon'
             });
+
+            if (['/jobs', '/canada-jobs', '/europe-jobs', '/spain-jobs', '/spain', '/companies', '/spain-companies'].includes(window.location.pathname)) {
+                window.gtag('event', 'job_application_click', {
+                    link_url: destination.href,
+                    page_path: window.location.pathname,
+                    transport_type: 'beacon'
+                });
+            }
         }
 
         if (destination.pathname === '/for-companies') {
