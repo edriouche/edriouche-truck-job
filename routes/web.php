@@ -219,4 +219,17 @@ Route::post('/for-companies/request', function (Request $request) {
 
 Route::view('/youth-drivers-morocco', 'youth-drivers-morocco');
 
+// Stable, crawlable language-specific homepages. Existing content is reused.
+$renderLocalizedHome = function (string $locale) {
+    \Illuminate\Support\Facades\App::setLocale($locale);
+    $galleryItems = \App\Models\GalleryItem::latest()->take(6)->get();
+    $view = $locale === 'en' ? 'welcome-en' : 'welcome';
 
+    return response()->view($view, compact('galleryItems'))
+        ->withCookie(cookie('locale', $locale, 60 * 24 * 365));
+};
+
+foreach (['ar', 'es', 'fr', 'en'] as $homeLocale) {
+    Route::get('/' . $homeLocale, fn () => $renderLocalizedHome($homeLocale))
+        ->name('home.locale.' . $homeLocale);
+}

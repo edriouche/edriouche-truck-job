@@ -15,6 +15,7 @@
     </script>
 @php
     $homeLocale = app()->getLocale();
+    $homeCanonicalUrl = 'https://edriouchetruckjobs.ma/' . $homeLocale;
     $homeSeoTitle = match ($homeLocale) {
         'es' => 'Edriouche Truck Job | Empleo y formación para camioneros',
         'fr' => 'Edriouche Truck Job | Emploi et formation des conducteurs routiers',
@@ -71,13 +72,18 @@
       ]
     }
     </script>
-    <link rel="canonical" href="https://edriouchetruckjobs.ma/">
+    <link rel="canonical" href="{{ $homeCanonicalUrl }}">
+    <link rel="alternate" hreflang="ar" href="https://edriouchetruckjobs.ma/ar">
+    <link rel="alternate" hreflang="es" href="https://edriouchetruckjobs.ma/es">
+    <link rel="alternate" hreflang="fr" href="https://edriouchetruckjobs.ma/fr">
+    <link rel="alternate" hreflang="en" href="https://edriouchetruckjobs.ma/en">
+    <link rel="alternate" hreflang="x-default" href="https://edriouchetruckjobs.ma/ar">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Edriouche Truck Job">
     <meta property="og:title" content="{{ $homeSeoTitle }}">
     <meta property="og:locale" content="{{ $homeOgLocale }}">
     <meta property="og:description" content="{{ $homeOgDescription }}">
-    <meta property="og:url" content="https://edriouchetruckjobs.ma/">
+    <meta property="og:url" content="{{ $homeCanonicalUrl }}">
     <meta property="og:image" content="https://edriouchetruckjobs.ma/images/founder.jpg?v=2">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ $homeTwitterTitle }}">
@@ -462,13 +468,13 @@
 
 <header>
     <div class="nav">
-        <a class="brand" href="/">Edriouche <span>Truck Job</span></a>
+        <a class="brand" href="/{{ $homeLocale }}">Edriouche <span>Truck Job</span></a>
 
         <div class="languages">
-            <a href="/lang/ar">🇲🇦 العربية</a>
-            <a href="/lang/es">🇪🇸 Español</a>
-            <a href="/lang/fr">🇫🇷 Français</a>
-            <a href="/lang/en">🇬🇧 English</a>
+            <a href="/ar">🇲🇦 العربية</a>
+            <a href="/es">🇪🇸 Español</a>
+            <a href="/fr">🇫🇷 Français</a>
+            <a href="/en">🇬🇧 English</a>
         </div>
     </div>
 </header>

@@ -27,12 +27,17 @@
   ]
 }
 </script>
-<link rel="canonical" href="https://edriouchetruckjobs.ma/">
+<link rel="canonical" href="https://edriouchetruckjobs.ma/en">
+<link rel="alternate" hreflang="ar" href="https://edriouchetruckjobs.ma/ar">
+<link rel="alternate" hreflang="es" href="https://edriouchetruckjobs.ma/es">
+<link rel="alternate" hreflang="fr" href="https://edriouchetruckjobs.ma/fr">
+<link rel="alternate" hreflang="en" href="https://edriouchetruckjobs.ma/en">
+<link rel="alternate" hreflang="x-default" href="https://edriouchetruckjobs.ma/ar">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Edriouche Truck Job">
 <meta property="og:title" content="Edriouche Truck Job | Truck Driver Jobs, Training & Road Transport">
 <meta property="og:description" content="Truck driver jobs, professional training and reliable road transport information for drivers in Morocco, Europe and Canada.">
-<meta property="og:url" content="https://edriouchetruckjobs.ma/">
+<meta property="og:url" content="https://edriouchetruckjobs.ma/en">
 <meta property="og:image" content="https://edriouchetruckjobs.ma/images/founder.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Edriouche Truck Job | Truck Driver Jobs & Training">
@@ -75,9 +80,9 @@ a{color:#075da8}nav a{padding:10px 14px;border:1px solid #cbd7e2;border-radius:8
 </header>
 <main>
 <div class="languages">
-<a href="/lang/ar?redirect=%2F">🇲🇦 العربية</a> |
-<a href="/lang/es?redirect=%2F">🇪🇸 Español</a> |
-<a href="/lang/fr?redirect=%2F">🇫🇷 Français</a> |
+<a href="/ar">🇲🇦 العربية</a> |
+<a href="/es">🇪🇸 Español</a> |
+<a href="/fr">🇫🇷 Français</a> |
 <strong>🇬🇧 English</strong>
 </div>
 <section class="founder">
