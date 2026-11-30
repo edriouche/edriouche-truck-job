@@ -3,7 +3,7 @@
 return [
     'reference' => 'reference',
     'title' => '🇲🇦 Morocco truck-driver listings — reviewed 30 November 2026',
-    'review' => 'Page and links reviewed on 26 November 2026. This page includes recent and older listings; publication does not confirm that a vacancy is still open. Verify with the employer or ANAPEC reference before applying.',
+    'review' => 'Page and links reviewed on 30 November 2026. This page includes recent and older listings; publication does not confirm that a vacancy is still open. Verify with the employer or ANAPEC reference before applying.',
     'warning' => '⚠️ Apply through official channels. Do not pay an intermediary in exchange for a promise of employment.',
     'date' => '📅 Listing date',
     'positions' => 'advertised positions',
