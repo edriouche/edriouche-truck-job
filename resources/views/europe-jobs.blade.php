@@ -194,7 +194,6 @@ $items = [
 </section>
 @endforeach
 <!-- New vacancies verified against original sources on 30 November 2026 -->
-<!-- New vacancies verified against original sources on 30 November 2026 -->
 <section class="country">
 <h2>🇧🇪 Accent Jobs — @if($locale==='en')CE driver, maritime container transport (Mendonk)@elseif($locale==='es')Conductor CE para transporte de contenedores marítimos (Mendonk)@elseif($locale==='fr')Chauffeur CE — transport de conteneurs maritimes (Mendonk)@else سائق CE لنقل الحاويات البحرية (Mendonk)@endif</h2>
 <p><strong>@if($locale==='en')Published 19 November 2026 · Checked 30 November 2026 @elseif($locale==='es')Publicado el 19 de noviembre de 2026 · Verificado el 30 de noviembre de 2026 @elseif($locale==='fr')Publié le 19 novembre 2026 · Vérifié le 30 novembre 2026 @else نُشر 19 نوفمبر 2026 · آخر تحقق 30 نوفمبر 2026 @endif</strong></p>
