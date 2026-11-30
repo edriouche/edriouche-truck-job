@@ -3,7 +3,7 @@
 return [
     'reference' => 'referencia',
     'title' => '🇲🇦 Ofertas para conductores de camión en Marruecos — revisión 30 de noviembre de 2026',
-    'review' => 'Página y enlaces revisados el 26 de noviembre de 2026. La página incluye anuncios recientes y otros anteriores; su publicación no confirma que las vacantes sigan abiertas. Verifique con la empresa o con la referencia ANAPEC antes de solicitar el puesto.',
+    'review' => 'Página y enlaces revisados el 30 de noviembre de 2026. La página incluye anuncios recientes y otros anteriores; su publicación no confirma que las vacantes sigan abiertas. Verifique con la empresa o con la referencia ANAPEC antes de solicitar el puesto.',
     'warning' => '⚠️ Presente su candidatura por canales oficiales. No pague a intermediarios a cambio de promesas de contratación.',
     'date' => '📅 Fecha del anuncio',
     'positions' => 'puestos anunciados',
