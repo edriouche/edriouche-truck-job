@@ -2,8 +2,8 @@
 
 return [
     'reference' => 'referencia',
-    'title' => '🇲🇦 Ofertas para conductores de camión en Marruecos — revisión 26 de noviembre de 2026',
-    'review' => 'Página y enlaces revisados el 26 de noviembre de 2026. La página incluye anuncios recientes y otros anteriores; su publicación no confirma que las vacantes sigan abiertas. Verifique con la empresa o con la referencia ANAPEC antes de solicitar el puesto.',
+    'title' => '🇲🇦 Ofertas para conductores de camión en Marruecos — revisión 30 de noviembre de 2026',
+    'review' => 'Página y enlaces revisados el 30 de noviembre de 2026. La página incluye anuncios recientes y otros anteriores; su publicación no confirma que las vacantes sigan abiertas. Verifique con la empresa o con la referencia ANAPEC antes de solicitar el puesto.',
     'warning' => '⚠️ Presente su candidatura por canales oficiales. No pague a intermediarios a cambio de promesas de contratación.',
     'date' => '📅 Fecha del anuncio',
     'positions' => 'puestos anunciados',
@@ -109,17 +109,7 @@ return [
             '⚠️ Anuncio publicado en Jobsquare; confirme la vacante con la empresa.',
             'https://www.jobsquare.ma/job/24516/chauffeur-poids-lourd-permis-ec-h-f-camion-ampliroll-zone-franche-tanger/'
         ],
-        [
-            'Todo Marruecos — sede en Casablanca',
-            'MG Atlas Logistics — conductor de camión, transporte nacional',
-            '—',
-            'Fecha de publicación no especificada; fecha límite: 28 de noviembre de 2026',
-            '1 puesto anunciado',
-            '🚛 Permiso EC; transporte de mercancías por todo Marruecos, revisión del vehículo y sujeción de la carga.',
-            '🗣️ Idioma del anuncio: francés; idioma de trabajo no especificado. Salario y contrato no indicados.',
-            '⚠️ Anuncio difundido por Jobsquare; confirme los datos con la empresa antes de solicitarlo.',
-            'https://www.jobsquare.ma/job/23608/chauffeur-se-poids-lourd-h-f-permis-ec-trajets-dans-tout-le-maroc-casablanca/'
-        ],
+
 
         [
             'Casablanca — Dar Bouazza',

@@ -2,8 +2,8 @@
 
 return [
     'reference' => 'reference',
-    'title' => '🇲🇦 Morocco truck-driver listings — reviewed 26 November 2026',
-    'review' => 'Page and links reviewed on 26 November 2026. This page includes recent and older listings; publication does not confirm that a vacancy is still open. Verify with the employer or ANAPEC reference before applying.',
+    'title' => '🇲🇦 Morocco truck-driver listings — reviewed 30 November 2026',
+    'review' => 'Page and links reviewed on 30 November 2026. This page includes recent and older listings; publication does not confirm that a vacancy is still open. Verify with the employer or ANAPEC reference before applying.',
     'warning' => '⚠️ Apply through official channels. Do not pay an intermediary in exchange for a promise of employment.',
     'date' => '📅 Listing date',
     'positions' => 'advertised positions',
@@ -110,17 +110,7 @@ return [
             '⚠️ Listed on Jobsquare; confirm the vacancy with the employer.',
             'https://www.jobsquare.ma/job/24516/chauffeur-poids-lourd-permis-ec-h-f-camion-ampliroll-zone-franche-tanger/'
         ],
-        [
-            'Nationwide Morocco — company base in Casablanca',
-            'MG Atlas Logistics — heavy-truck driver, domestic transport',
-            '—',
-            'Publication date not specified; deadline: 28 November 2026',
-            '1 advertised position',
-            '🚛 EC licence; goods transport throughout Morocco, vehicle checks and load securing.',
-            '🗣️ Listing language: French; working language not specified. Salary and contract not stated.',
-            '⚠️ Listed via Jobsquare; verify details with the employer before applying.',
-            'https://www.jobsquare.ma/job/23608/chauffeur-se-poids-lourd-h-f-permis-ec-trajets-dans-tout-le-maroc-casablanca/'
-        ],
+
 
         [
             'Casablanca — Dar Bouazza',

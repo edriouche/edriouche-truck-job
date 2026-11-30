@@ -2,8 +2,8 @@
 
 return [
     'reference' => 'référence',
-    'title' => '🇲🇦 Offres de conducteurs poids lourds au Maroc — vérifiées le 26 novembre 2026',
-    'review' => 'Page et liens revus le 26 novembre 2026. La page regroupe des annonces récentes et plus anciennes ; leur présence ne confirme pas que les postes sont toujours vacants. Vérifiez auprès de l’entreprise ou avec la référence ANAPEC avant de postuler.',
+    'title' => '🇲🇦 Offres de conducteurs poids lourds au Maroc — vérifiées le 30 novembre 2026',
+    'review' => 'Page et liens revus le 30 novembre 2026. La page regroupe des annonces récentes et plus anciennes ; leur présence ne confirme pas que les postes sont toujours vacants. Vérifiez auprès de l’entreprise ou avec la référence ANAPEC avant de postuler.',
     'warning' => '⚠️ Postulez par les canaux officiels. Ne payez aucun intermédiaire en échange d’une promesse d’embauche.',
     'date' => '📅 Date de l’annonce',
     'positions' => 'postes annoncés',
@@ -109,17 +109,7 @@ return [
             '⚠️ Annonce publiée sur Jobsquare ; confirmez la disponibilité auprès de l’entreprise.',
             'https://www.jobsquare.ma/job/24516/chauffeur-poids-lourd-permis-ec-h-f-camion-ampliroll-zone-franche-tanger/'
         ],
-        [
-            'Tout le Maroc — siège à Casablanca',
-            'MG Atlas Logistics — conducteur poids lourd, transport national',
-            '—',
-            'Date de publication non précisée ; date limite : 28 novembre 2026',
-            '1 poste annoncé',
-            '🚛 Permis EC ; transport de marchandises dans tout le Maroc, contrôle du véhicule et arrimage.',
-            '🗣️ Langue de l’annonce : français ; langue de travail non précisée. Salaire et contrat non indiqués.',
-            '⚠️ Annonce via Jobsquare ; vérifiez les informations auprès de l’employeur avant de postuler.',
-            'https://www.jobsquare.ma/job/23608/chauffeur-se-poids-lourd-h-f-permis-ec-trajets-dans-tout-le-maroc-casablanca/'
-        ],
+
 
         [
             'Casablanca — Dar Bouazza',
