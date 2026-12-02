@@ -2,13 +2,13 @@
 
 return [
     'reference' => 'reference',
-    'title' => '🇲🇦 Morocco truck-driver listings — reviewed 30 November 2026',
-    'review' => 'Page and links reviewed on 30 November 2026. This page includes recent and older listings; publication does not confirm that a vacancy is still open. Verify with the employer or ANAPEC reference before applying.',
+    'title' => '🇲🇦 Morocco truck-driver listings — reviewed 2 December 2026',
+    'review' => 'Page and links reviewed on 2 December 2026. Listings have different publication dates; their presence or recent date does not confirm that a vacancy is still open. Verify directly with the employer or ANAPEC before applying.',
     'warning' => '⚠️ Apply through official channels. Do not pay an intermediary in exchange for a promise of employment.',
     'date' => '📅 Listing date',
     'positions' => 'advertised positions',
     'salary' => '💰 Salary not specified.',
-    'status' => '🟡 Status: current availability is unconfirmed. Check with ANAPEC whether applications are still open and verify the conditions.',
+    'status' => '⚪ Status: reference listing, not a confirmed vacancy. Do not treat the position as open until the employer or ANAPEC confirms that applications are still being accepted.',
     'source' => 'Listing details and source',
     'offers' => [
         [
@@ -103,7 +103,7 @@ return [
             'Tangier — Free Zone',
             'Elec Recyclage — Ampliroll heavy-truck driver',
             '—',
-            'Publication date not specified; deadline: 1 December 2026',
+            'Publication date not specified; stated deadline: 1 December 2026 (passed). Do not treat this as an open vacancy unless the employer confirms an extension.',
             '1 advertised position',
             '🚛 EC licence, heavy-truck experience and ability to operate an Ampliroll system.',
             '🗣️ Listing language: French; working language not specified. Salary and contract not stated.',

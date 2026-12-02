@@ -2,13 +2,13 @@
 
 return [
     'reference' => 'référence',
-    'title' => '🇲🇦 Offres de conducteurs poids lourds au Maroc — vérifiées le 30 novembre 2026',
-    'review' => 'Page et liens revus le 30 novembre 2026. La page regroupe des annonces récentes et plus anciennes ; leur présence ne confirme pas que les postes sont toujours vacants. Vérifiez auprès de l’entreprise ou avec la référence ANAPEC avant de postuler.',
+    'title' => '🇲🇦 Offres de conducteurs poids lourds au Maroc — révisées le 2 décembre 2026',
+    'review' => 'Page et liens revus le 2 décembre 2026. Les annonces ont des dates différentes ; leur présence ou leur date récente ne confirme pas qu’un poste est toujours vacant. Vérifiez directement auprès de l’entreprise ou avec la référence ANAPEC avant de postuler.',
     'warning' => '⚠️ Postulez par les canaux officiels. Ne payez aucun intermédiaire en échange d’une promesse d’embauche.',
     'date' => '📅 Date de l’annonce',
     'positions' => 'postes annoncés',
     'salary' => '💰 Salaire non précisé.',
-    'status' => '🟡 Statut : la disponibilité actuelle n’est pas confirmée. Vérifiez auprès de l’ANAPEC si les candidatures sont toujours ouvertes et quelles sont les conditions.',
+    'status' => '⚪ Statut : annonce de référence non confirmée. Ne considérez pas le poste comme ouvert avant confirmation de l’entreprise ou de l’ANAPEC.',
     'source' => 'Détails et source de l’offre',
     'offers' => [
         [
@@ -102,7 +102,7 @@ return [
             'Tanger — zone franche',
             'Elec Recyclage — conducteur poids lourd Ampliroll',
             '—',
-            'Date de publication non précisée ; date limite : 1 décembre 2026',
+            'Date de publication non précisée ; date limite annoncée : 1 décembre 2026 (dépassée). Ne considérez pas l’offre comme ouverte sans confirmation d’une prolongation par l’entreprise.',
             '1 poste annoncé',
             '🚛 Permis EC, expérience en poids lourd et maîtrise du système Ampliroll.',
             '🗣️ Langue de l’annonce : français ; langue de travail non précisée. Salaire et contrat non indiqués.',
