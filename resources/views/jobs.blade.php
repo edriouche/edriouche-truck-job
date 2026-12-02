@@ -261,7 +261,7 @@
 <p>🚛 نقل البضائع بالشاحنات</p>
 <p>📄 رخصة مناسبة للشاحنات + خبرة في النقل الطرقي</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-lalac-4476535337" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-lalac-4476535337" class="official" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -270,7 +270,7 @@
 <p>🚛 نقل وتوزيع البضائع</p>
 <p>📄 رخصة مهنية للشاحنات + خبرة مؤكدة</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-4472433984" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-4472433984" class="official" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -279,7 +279,7 @@
 <p>🚛 قيادة الشاحنات والرحلات الطويلة</p>
 <p>📄 رخصة الشاحنات + خبرة مؤكدة</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-at-chauffeur-b-c-d-4464936285" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-at-chauffeur-b-c-d-4464936285" class="official" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -288,7 +288,7 @@
 <p>🚛 نقل البضائع</p>
 <p>📄 Permis C أو EC + خبرة 1 إلى 2 سنة + وثائق محدثة</p>
 <p>💼 CDI / CDD – الراتب حسب الخبرة</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-coliaty-4444733699" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-coliaty-4444733699" class="official" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب ↔ أوروبا</span>
@@ -298,7 +298,7 @@
 <p>📄 Permis CE + خبرة في النقل الدولي + معرفة القوانين الأوروبية</p>
 <p>⭐ تأشيرة شنغن ميزة وليست ضماناً للتوظيف أو التأشيرة</p>
 <p>📧 contact@aplustransport.ma</p>
-<a href="https://ma.linkedin.com/in/amine-aztob" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
+<a href="https://ma.linkedin.com/in/amine-aztob" class="official" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 </div>
 
