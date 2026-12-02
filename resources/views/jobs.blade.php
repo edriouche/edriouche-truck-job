@@ -169,6 +169,10 @@
         <p>{{ __('messages.jobs_intro') }}</p>
     </div>
 
+    <div class="intro" style="margin-top:16px;">
+        <p><strong>{{ app()->getLocale() === 'ar' ? 'طريقة التقديم:' : (app()->getLocale() === 'fr' ? 'Comment postuler :' : (app()->getLocale() === 'es' ? 'Cómo solicitar :' : 'How to apply:')) }}</strong> {{ app()->getLocale() === 'ar' ? 'اضغط على زر التقديم فقط عندما يحيلك إلى قناة توظيف رسمية. إذا كان الزر يعرض الإعلان أو المصدر، فتحقق من وجود تعليمات التقديم لدى الشركة قبل إرسال وثائقك.' : (app()->getLocale() === 'fr' ? 'Utilisez le bouton de candidature uniquement s’il mène à un canal officiel de recrutement. Si le bouton affiche l’annonce ou la source, vérifiez les instructions auprès de l’entreprise avant d’envoyer vos documents.' : (app()->getLocale() === 'es' ? 'Use el botón de solicitud solo si dirige a un canal oficial de contratación. Si muestra el anuncio o la fuente, confirme las instrucciones con la empresa antes de enviar documentos.' : 'Use an application button only when it leads to an official recruitment channel. If a button opens a listing or source, confirm the application instructions with the employer before sending documents.')) }}</p>
+    </div>
+
     <section class="status-guide" aria-label="{{ app()->getLocale() === 'ar' ? 'حالة عروض العمل' : (app()->getLocale() === 'fr' ? 'Statut des offres' : (app()->getLocale() === 'es' ? 'Estado de las ofertas' : 'Listing status')) }}">
         <h2>{{ app()->getLocale() === 'ar' ? 'كيف تقرأ حالة الإعلان؟' : (app()->getLocale() === 'fr' ? 'Comment lire le statut d’une annonce ?' : (app()->getLocale() === 'es' ? '¿Cómo interpretar el estado de una oferta?' : 'How to read a listing status')) }}</h2>
         <p>🟢 {{ app()->getLocale() === 'ar' ? 'حديث: تحقق من أن الشركة ما زالت تستقبل الطلبات قبل التقديم.' : (app()->getLocale() === 'fr' ? 'Récent : vérifiez que l’entreprise accepte toujours les candidatures.' : (app()->getLocale() === 'es' ? 'Reciente: confirme que la empresa sigue aceptando candidaturas.' : 'Recent: confirm the employer is still accepting applications.')) }}</p>
@@ -189,7 +193,7 @@
         </p>
         <p>{!! __('messages.naceur_classification') !!}</p>
         <a href="https://www.stn.ma/recrutement.html" class="official" target="_blank">
-            {{ __('messages.official_recruitment') }}
+            {{ app()->getLocale() === 'ar' ? 'قدّم عبر الموقع الرسمي' : (app()->getLocale() === 'fr' ? 'Postuler sur le site officiel' : (app()->getLocale() === 'es' ? 'Solicitar en el sitio oficial' : 'Apply on the official website')) }}
         </a>
     </div>
 
@@ -206,7 +210,7 @@
         <p>📧 recrutement@marotrans.co.ma</p>
         <a href="https://fr.linkedin.com/posts/marotrans_marotrans-recrute-des-chauffeurs-poids-activity-7486105367849046016-MsXW"
            class="official" target="_blank">
-            {{ __('messages.details_source') }}
+            {{ app()->getLocale() === 'ar' ? 'عرض الإعلان الأصلي' : (app()->getLocale() === 'fr' ? 'Voir l’annonce originale' : (app()->getLocale() === 'es' ? 'Ver el anuncio original' : 'View original listing')) }}
         </a>
     </div>
 
@@ -224,7 +228,7 @@
         <p>📧 rhmatsntro@gmail.com</p>
         <p>📱 WhatsApp: 06 61 39 72 57</p>
         <a href="https://www.sntro.ma/" class="official" target="_blank">
-            {{ __('messages.company_website') }}
+            {{ app()->getLocale() === 'ar' ? 'زيارة الموقع الرسمي للشركة' : (app()->getLocale() === 'fr' ? 'Visiter le site officiel de l’entreprise' : (app()->getLocale() === 'es' ? 'Visitar el sitio oficial de la empresa' : 'Visit company website')) }}
         </a>
     </div>
 
@@ -239,7 +243,7 @@
         </p>
         <p><strong>{{ __('messages.classification') }}:</strong> {{ __('messages.variable_conditions') }}</p>
         <a href="https://www.al7.ma/" class="official" target="_blank">
-            {{ __('messages.apply_official') }}
+            {{ app()->getLocale() === 'ar' ? 'التواصل والتقديم عبر الشركة' : (app()->getLocale() === 'fr' ? 'Contacter l’entreprise et postuler' : (app()->getLocale() === 'es' ? 'Contactar y solicitar a la empresa' : 'Contact and apply through the employer')) }}
         </a>
     </div>
 
@@ -257,7 +261,7 @@
 <p>🚛 نقل البضائع بالشاحنات</p>
 <p>📄 رخصة مناسبة للشاحنات + خبرة في النقل الطرقي</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-lalac-4476535337" target="_blank" rel="noopener noreferrer">المصدر</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-lalac-4476535337" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -266,7 +270,7 @@
 <p>🚛 نقل وتوزيع البضائع</p>
 <p>📄 رخصة مهنية للشاحنات + خبرة مؤكدة</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-4472433984" target="_blank" rel="noopener noreferrer">المصدر</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-4472433984" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -275,7 +279,7 @@
 <p>🚛 قيادة الشاحنات والرحلات الطويلة</p>
 <p>📄 رخصة الشاحنات + خبرة مؤكدة</p>
 <p>💼 دوام كامل</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-at-chauffeur-b-c-d-4464936285" target="_blank" rel="noopener noreferrer">المصدر</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-de-camion-at-chauffeur-b-c-d-4464936285" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -284,7 +288,7 @@
 <p>🚛 نقل البضائع</p>
 <p>📄 Permis C أو EC + خبرة 1 إلى 2 سنة + وثائق محدثة</p>
 <p>💼 CDI / CDD – الراتب حسب الخبرة</p>
-<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-coliaty-4444733699" target="_blank" rel="noopener noreferrer">المصدر</a>
+<a href="https://ma.linkedin.com/jobs/view/chauffeur-at-coliaty-4444733699" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 <div class="job">
 <span class="badge">المغرب ↔ أوروبا</span>
@@ -294,7 +298,7 @@
 <p>📄 Permis CE + خبرة في النقل الدولي + معرفة القوانين الأوروبية</p>
 <p>⭐ تأشيرة شنغن ميزة وليست ضماناً للتوظيف أو التأشيرة</p>
 <p>📧 contact@aplustransport.ma</p>
-<a href="https://ma.linkedin.com/in/amine-aztob" target="_blank" rel="noopener noreferrer">المصدر</a>
+<a href="https://ma.linkedin.com/in/amine-aztob" target="_blank" rel="noopener noreferrer">عرض الإعلان الأصلي</a>
 </div>
 </div>
 
@@ -329,7 +333,7 @@ $locale = app()->getLocale();
         <p>{{ __('morocco_jobs.salary') }}</p>
     @endif
     <p>{{ __('morocco_jobs.status') }}</p>
-    <a href="{{ $offer[array_key_last($offer)] }}" class="official" target="_blank" rel="noopener noreferrer">{{ __('morocco_jobs.source') }}</a>
+    <a href="{{ $offer[array_key_last($offer)] }}" class="official" target="_blank" rel="noopener noreferrer">{{ app()->getLocale() === 'ar' ? 'عرض المصدر الأصلي' : (app()->getLocale() === 'fr' ? 'Voir la source originale' : (app()->getLocale() === 'es' ? 'Ver la fuente original' : 'View original source')) }}</a>
 </div>
 @endforeach
 
@@ -352,7 +356,7 @@ $locale = app()->getLocale();
             <p>✉️ {{ $company[3] }}</p>
         @endif
         @if(!empty($company[4]))
-            <a href="{{ $company[4] }}" class="official" target="_blank" rel="noopener">{{ __('jobs.website') }}</a>
+            <a href="{{ $company[4] }}" class="official" target="_blank" rel="noopener">{{ app()->getLocale() === 'ar' ? 'زيارة الموقع الرسمي' : (app()->getLocale() === 'fr' ? 'Visiter le site officiel' : (app()->getLocale() === 'es' ? 'Visitar el sitio oficial' : 'Visit official website')) }}</a>
         @else
             <p>📌 {{ __('jobs.call') }}</p>
         @endif
