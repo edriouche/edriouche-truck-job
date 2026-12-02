@@ -102,7 +102,7 @@ return [
             'Tánger — zona franca',
             'Elec Recyclage — conductor de camión Ampliroll',
             '—',
-            'Fecha de publicación no especificada; fecha límite: 1 de diciembre de 2026',
+            'Fecha de publicación no especificada; fecha límite anunciada: 1 de diciembre de 2026 (vencida). No considere la oferta abierta salvo que la empresa confirme una prórroga.',
             '1 puesto anunciado',
             '🚛 Permiso EC, experiencia con camiones pesados y dominio del sistema Ampliroll.',
             '🗣️ Idioma del anuncio: francés; idioma de trabajo no especificado. Salario y contrato no indicados.',
