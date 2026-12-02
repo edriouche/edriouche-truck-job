@@ -103,7 +103,7 @@ return [
             'Tangier — Free Zone',
             'Elec Recyclage — Ampliroll heavy-truck driver',
             '—',
-            'Publication date not specified; deadline: 1 December 2026',
+            'Publication date not specified; stated deadline: 1 December 2026 (passed). Do not treat this as an open vacancy unless the employer confirms an extension.',
             '1 advertised position',
             '🚛 EC licence, heavy-truck experience and ability to operate an Ampliroll system.',
             '🗣️ Listing language: French; working language not specified. Salary and contract not stated.',
