@@ -102,7 +102,7 @@ return [
             'Tanger — zone franche',
             'Elec Recyclage — conducteur poids lourd Ampliroll',
             '—',
-            'Date de publication non précisée ; date limite : 1 décembre 2026',
+            'Date de publication non précisée ; date limite annoncée : 1 décembre 2026 (dépassée). Ne considérez pas l’offre comme ouverte sans confirmation d’une prolongation par l’entreprise.',
             '1 poste annoncé',
             '🚛 Permis EC, expérience en poids lourd et maîtrise du système Ampliroll.',
             '🗣️ Langue de l’annonce : français ; langue de travail non précisée. Salaire et contrat non indiqués.',
