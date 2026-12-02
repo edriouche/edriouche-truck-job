@@ -33,24 +33,24 @@
             color: #222;
             word-wrap: break-word;
             overflow-wrap: anywhere;
-        
+        }
 
         header {
             text-align: center;
             padding: 25px 15px;
-        
+        }
 
         header h1 {
             margin: 0;
             font-size: 28px;
-        
+        }
 
         .container {
             width: 100%;
             max-width: 1000px;
             margin: auto;
             padding: 30px 20px;
-        
+        }
 
         .intro {
             background: white;
@@ -58,7 +58,7 @@
             border-radius: 12px;
             text-align: center;
             margin-bottom: 25px;
-        
+        }
 
         .job {
             background: white;
@@ -66,22 +66,33 @@
             margin-bottom: 18px;
             border-radius: 12px;
             box-shadow: 0 3px 12px rgba(0,0,0,.08);
-        
+        }
 
         .job h2 {
             margin-top: 0;
-        
+        }
 
         .job p {
             line-height: 1.8;
-        
+        }
 
         .badge {
             background: #dc2626;
             padding: 6px 12px;
             border-radius: 20px;
             font-size: 14px;
-        
+        }
+
+        .status-guide {
+            background: #fff;
+            border: 1px solid #d8dee8;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin: 0 0 24px;
+            line-height: 1.8;
+        }
+        .status-guide h2 { margin: 0 0 8px; font-size: 19px; }
+        .status-guide p { margin: 6px 0; }
 
         .official { display:inline-block; margin-top:12px; padding:11px 18px; background:#111827; color:white; text-decoration:none; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,.15); font-weight:700; transition:.25s; }
         
@@ -93,7 +104,7 @@
             text-align: center;
             padding: 20px;
             margin-top: 20px;
-        
+        }
 
         @media (max-width: 600px) {
             header h1 {
@@ -155,10 +166,16 @@
 
     <div class="intro">
         <h2>{{ __('messages.jobs_available') }}</h2>
-        <p>
-            {{ __('messages.jobs_intro') }}
-        </p>
+        <p>{{ __('messages.jobs_intro') }}</p>
     </div>
+
+    <section class="status-guide" aria-label="{{ app()->getLocale() === 'ar' ? 'حالة عروض العمل' : (app()->getLocale() === 'fr' ? 'Statut des offres' : (app()->getLocale() === 'es' ? 'Estado de las ofertas' : 'Listing status')) }}">
+        <h2>{{ app()->getLocale() === 'ar' ? 'كيف تقرأ حالة الإعلان؟' : (app()->getLocale() === 'fr' ? 'Comment lire le statut d’une annonce ?' : (app()->getLocale() === 'es' ? '¿Cómo interpretar el estado de una oferta?' : 'How to read a listing status')) }}</h2>
+        <p>🟢 {{ app()->getLocale() === 'ar' ? 'حديث: تحقق من أن الشركة ما زالت تستقبل الطلبات قبل التقديم.' : (app()->getLocale() === 'fr' ? 'Récent : vérifiez que l’entreprise accepte toujours les candidatures.' : (app()->getLocale() === 'es' ? 'Reciente: confirme que la empresa sigue aceptando candidaturas.' : 'Recent: confirm the employer is still accepting applications.')) }}</p>
+        <p>🟡 {{ app()->getLocale() === 'ar' ? 'غير مؤكد: الإعلان منشور، لكن استمرار الشغور لم يُثبت.' : (app()->getLocale() === 'fr' ? 'Non confirmé : l’annonce existe, mais le poste vacant n’est pas confirmé.' : (app()->getLocale() === 'es' ? 'No confirmado: existe el anuncio, pero no se ha confirmado la vacante.' : 'Unconfirmed: the listing exists, but the vacancy has not been confirmed.')) }}</p>
+        <p>⚪ {{ app()->getLocale() === 'ar' ? 'قديم/مرجعي: استخدمه للبحث عن الشركة فقط، ولا تعتبره فرصة مفتوحة.' : (app()->getLocale() === 'fr' ? 'Ancien / référence : utilisez-le pour identifier l’employeur, pas comme poste ouvert.' : (app()->getLocale() === 'es' ? 'Antiguo / referencia: úselo para localizar al empleador, no como vacante abierta.' : 'Older / reference only: use it to identify the employer, not as an open vacancy.')) }}</p>
+        <p><strong>{{ app()->getLocale() === 'ar' ? 'تنبيه:' : (app()->getLocale() === 'fr' ? 'Attention :' : (app()->getLocale() === 'es' ? 'Aviso:' : 'Important:')) }}</strong> {{ app()->getLocale() === 'ar' ? 'لا تدفع أي مبلغ مقابل التوظيف، ولا ترسل وثائق حساسة قبل التحقق من الجهة.' : (app()->getLocale() === 'fr' ? 'Ne payez jamais pour être recruté et ne transmettez pas de documents sensibles avant d’avoir vérifié l’employeur.' : (app()->getLocale() === 'es' ? 'Nunca pague por una contratación ni envíe documentos sensibles sin verificar al empleador.' : 'Never pay for recruitment or send sensitive documents before verifying the employer.')) }}</p>
+    </section>
 
     <div class="job">
         <span class="badge">{{ __('messages.morocco') }}</span>
@@ -231,7 +248,7 @@
 <div class="container" style="margin-top:35px;">
 <div class="intro">
 <h2>🇲🇦 عروض حديثة لسائقي الشاحنات في المغرب</h2>
-<p>آخر مراجعة تحريرية: 30 نوفمبر 2026. هذه مراجعة للمعلومات المنشورة وليست تأكيدًا لاستمرار الشغور؛ تحقق مباشرة من الشركة قبل إرسال الوثائق أو السفر.</p>
+<p>آخر مراجعة تحريرية: 2 ديسمبر 2026. تاريخ النشر أو المراجعة لا يؤكد استمرار الشغور؛ تحقق مباشرة من الشركة قبل إرسال الوثائق أو السفر.</p>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
@@ -346,7 +363,7 @@ $locale = app()->getLocale();
 
     <div class="intro">
         <p><strong>{{ __('messages.no_guarantee') }}</strong></p>
-        <p>📅 {{ app()->getLocale() === 'ar' ? 'آخر مراجعة للصفحة: 30 نوفمبر 2026' : (app()->getLocale() === 'es' ? 'Última revisión de la página: 30 de noviembre de 2026' : (app()->getLocale() === 'fr' ? 'Dernière révision de la page : 30 novembre 2026' : 'Page last reviewed: 30 November 2026')) }}</p>
+        <p>📅 {{ app()->getLocale() === 'ar' ? 'آخر مراجعة للصفحة: 2 ديسمبر 2026' : (app()->getLocale() === 'es' ? 'Última revisión de la página: 2 de diciembre de 2026' : (app()->getLocale() === 'fr' ? 'Dernière révision de la page : 2 décembre 2026' : 'Page last reviewed: 2 December 2026')) }}</p>
     </div>
 
 </div>
