@@ -547,29 +547,29 @@
 </section>
 
 <section class="section" style="padding-top:8px;padding-bottom:18px;">
-    <div style="max-width:1100px;margin:auto;padding:22px 24px;border-radius:16px;background:#fff;border:1px solid #dbe5ef;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+    <div style="max-width:1100px;margin:auto;padding:22px 24px;border-radius:16px;background:#0b3a68;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
         <div style="flex:1 1 520px;">
-            <span style="color:#0b7a75;font-weight:800;">🆕 PRO TRUCKER GPS Mini</span>
+            <span style="color:#fbd77b;font-weight:800;">🚚 PRO TRUCKER GPS Mini</span>
             @if(app()->getLocale() === 'en')
-                <h2 style="margin:6px 0;">A simple trip companion for truck drivers</h2>
-                <p style="margin:0;">Explore the trial version, its features and ordering information.</p>
-                <p style="font-weight:800;color:#0b3a68;">Trial version · 100 MAD</p>
-                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">Learn more</a>
+                <h2 style="margin:6px 0;color:#fff;">A new digital solution for truck drivers</h2>
+                <p style="margin:0;color:#e6f0f7;">Discover PRO TRUCKER GPS Mini. Contact us for information and purchase details.</p>
+                <p style="font-weight:800;color:#fbd77b;">Available for 100 MAD</p>
+                <a href="https://wa.me/212602948084?text=Hello%2C%20I%20would%20like%20information%20about%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contact us on WhatsApp</a>
             @elseif(app()->getLocale() === 'fr')
-                <h2 style="margin:6px 0;">Un outil simple pour organiser les trajets en camion</h2>
-                <p style="margin:0;">Découvrez la version d’essai, ses fonctions et les modalités de commande.</p>
-                <p style="font-weight:800;color:#0b3a68;">Version d’essai · 100 DH</p>
-                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">En savoir plus</a>
+                <h2 style="margin:6px 0;color:#fff;">Une nouvelle solution numérique pour les chauffeurs routiers</h2>
+                <p style="margin:0;color:#e6f0f7;">Découvrez PRO TRUCKER GPS Mini. Contactez-nous pour obtenir des informations et connaître les modalités d’achat.</p>
+                <p style="font-weight:800;color:#fbd77b;">Disponible à 100 DH</p>
+                <a href="https://wa.me/212602948084?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contactez-nous sur WhatsApp</a>
             @elseif(app()->getLocale() === 'es')
-                <h2 style="margin:6px 0;">Una herramienta sencilla para organizar viajes en camión</h2>
-                <p style="margin:0;">Conoce la versión de prueba, sus funciones y cómo solicitarla.</p>
-                <p style="font-weight:800;color:#0b3a68;">Versión de prueba · 100 MAD</p>
-                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">Más información</a>
+                <h2 style="margin:6px 0;color:#fff;">Una nueva solución digital para camioneros</h2>
+                <p style="margin:0;color:#e6f0f7;">Descubre PRO TRUCKER GPS Mini. Contáctanos para recibir información y conocer cómo comprarlo.</p>
+                <p style="font-weight:800;color:#fbd77b;">Disponible por 100 MAD</p>
+                <a href="https://wa.me/212602948084?text=Hola%2C%20quiero%20informacion%20sobre%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contactar por WhatsApp</a>
             @else
-                <h2 style="margin:6px 0;">أداة بسيطة لتنظيم رحلات الشاحنات</h2>
-                <p style="margin:0;">تعرّف على النسخة التجريبية ومميزاتها وطريقة طلبها.</p>
-                <p style="font-weight:800;color:#0b3a68;">نسخة تجريبية · 100 درهم</p>
-                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">اكتشف PRO TRUCKER GPS Mini</a>
+                <h2 style="margin:6px 0;color:#fff;">حل رقمي جديد لمساعدة سائقي الشاحنات</h2>
+                <p style="margin:0;color:#e6f0f7;">اكتشف PRO TRUCKER GPS Mini، وتواصل معنا لمعرفة التفاصيل وطريقة الشراء.</p>
+                <p style="font-weight:800;color:#fbd77b;">السعر: 100 درهم</p>
+                <a href="https://wa.me/212602948084?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20PRO%20TRUCKER%20GPS%20Mini" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">تواصل معنا عبر واتساب</a>
             @endif
         </div>
         <div style="font-size:55px;">📍🚚</div>
