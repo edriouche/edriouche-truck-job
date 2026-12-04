@@ -219,4 +219,3 @@ Route::post('/for-companies/request', function (Request $request) {
 
 Route::view('/youth-drivers-morocco', 'youth-drivers-morocco');
 
-Route::view('/pro-trucker-gps-mini', 'pro-trucker-gps-mini');
