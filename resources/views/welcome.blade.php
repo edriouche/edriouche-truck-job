@@ -546,6 +546,36 @@
     </div>
 </section>
 
+<section class="section" style="padding-top:8px;padding-bottom:18px;">
+    <div style="max-width:1100px;margin:auto;padding:22px 24px;border-radius:16px;background:#fff;border:1px solid #dbe5ef;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+        <div style="flex:1 1 520px;">
+            <span style="color:#0b7a75;font-weight:800;">🆕 PRO TRUCKER GPS Mini</span>
+            @if(app()->getLocale() === 'en')
+                <h2 style="margin:6px 0;">A simple trip companion for truck drivers</h2>
+                <p style="margin:0;">Explore the trial version, its features and ordering information.</p>
+                <p style="font-weight:800;color:#0b3a68;">Trial version · 100 MAD</p>
+                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">Learn more</a>
+            @elseif(app()->getLocale() === 'fr')
+                <h2 style="margin:6px 0;">Un outil simple pour organiser les trajets en camion</h2>
+                <p style="margin:0;">Découvrez la version d’essai, ses fonctions et les modalités de commande.</p>
+                <p style="font-weight:800;color:#0b3a68;">Version d’essai · 100 DH</p>
+                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">En savoir plus</a>
+            @elseif(app()->getLocale() === 'es')
+                <h2 style="margin:6px 0;">Una herramienta sencilla para organizar viajes en camión</h2>
+                <p style="margin:0;">Conoce la versión de prueba, sus funciones y cómo solicitarla.</p>
+                <p style="font-weight:800;color:#0b3a68;">Versión de prueba · 100 MAD</p>
+                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">Más información</a>
+            @else
+                <h2 style="margin:6px 0;">أداة بسيطة لتنظيم رحلات الشاحنات</h2>
+                <p style="margin:0;">تعرّف على النسخة التجريبية ومميزاتها وطريقة طلبها.</p>
+                <p style="font-weight:800;color:#0b3a68;">نسخة تجريبية · 100 درهم</p>
+                <a href="/pro-trucker-gps-mini" style="display:inline-block;padding:10px 18px;border-radius:9px;background:#0b7a75;color:#fff;font-weight:700;">اكتشف PRO TRUCKER GPS Mini</a>
+            @endif
+        </div>
+        <div style="font-size:55px;">📍🚚</div>
+    </div>
+</section>
+
 <section class="section academy-feature">
     <a class="academy-feature-link" href="/training" aria-label="Open the Professional Driver Academy">
         <img src="{{ asset('images/academy-training-banner.svg') }}" alt="شاحنة أوروبية داخل مركز تدريب مهني مع مدرب وسائق يتعلمان فحص الشاحنة">
