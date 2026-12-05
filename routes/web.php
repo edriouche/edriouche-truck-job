@@ -131,8 +131,12 @@ Route::get('/lang/{locale}', function ($locale) {
         $target = '/';
     }
 
-    // Set the language without depending on session storage.
-    return redirect($target)->withCookie(cookie('locale', $locale, 60 * 24 * 365));
+    // Persist the selected language in both the session and cookie.
+    // This keeps the language selection reliable across browsers and redirects.
+    session(['locale' => $locale]);
+    app()->setLocale($locale);
+
+    return redirect()->to($target)->withCookie(cookie('locale', $locale, 60 * 24 * 365));
 });
 Route::view('/cmr-es', 'cmr-es');
 Route::view('/cmr-fr', 'cmr-fr');
