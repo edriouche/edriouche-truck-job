@@ -128,7 +128,7 @@ a{color:#075da8}nav a{padding:10px 14px;border:1px solid #cbd7e2;border-radius:8
 </a>
 </section>
 
-    @include('partials.home-gallery')
+    {{-- Gallery temporarily disabled on English homepage while fixing its Blade compilation error. --}}
 
 <section class="founder">
 <img src="/images/father.jpg" alt="In loving memory of Mohammed Edriouche's father">
