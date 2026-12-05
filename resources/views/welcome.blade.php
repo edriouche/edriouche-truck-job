@@ -546,33 +546,74 @@
     </div>
 </section>
 
-<section class="section" style="padding-top:8px;padding-bottom:18px;">
-    <div style="max-width:1100px;margin:auto;padding:22px 24px;border-radius:16px;background:#0b3a68;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
-        <div style="flex:1 1 520px;">
-            <span style="color:#fbd77b;font-weight:800;">🚚 PRO TRUCKER GPS Mini</span>
-            @if(app()->getLocale() === 'en')
-                <h2 style="margin:6px 0;color:#fff;">A new digital solution for truck drivers</h2>
-                <p style="margin:0;color:#e6f0f7;">Discover PRO TRUCKER GPS Mini. Contact us for information and purchase details.</p>
-                <p style="font-weight:800;color:#fbd77b;">Available for 100 MAD</p>
-                <a href="https://wa.me/212602948084?text=Hello%2C%20I%20would%20like%20information%20about%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contact us on WhatsApp</a>
-            @elseif(app()->getLocale() === 'fr')
-                <h2 style="margin:6px 0;color:#fff;">Une nouvelle solution numérique pour les chauffeurs routiers</h2>
-                <p style="margin:0;color:#e6f0f7;">Découvrez PRO TRUCKER GPS Mini. Contactez-nous pour obtenir des informations et connaître les modalités d’achat.</p>
-                <p style="font-weight:800;color:#fbd77b;">Disponible à 100 DH</p>
-                <a href="https://wa.me/212602948084?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contactez-nous sur WhatsApp</a>
-            @elseif(app()->getLocale() === 'es')
-                <h2 style="margin:6px 0;color:#fff;">Una nueva solución digital para camioneros</h2>
-                <p style="margin:0;color:#e6f0f7;">Descubre PRO TRUCKER GPS Mini. Contáctanos para recibir información y conocer cómo comprarlo.</p>
-                <p style="font-weight:800;color:#fbd77b;">Disponible por 100 MAD</p>
-                <a href="https://wa.me/212602948084?text=Hola%2C%20quiero%20informacion%20sobre%20PRO%20TRUCKER%20GPS%20Mini." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">Contactar por WhatsApp</a>
-            @else
-                <h2 style="margin:6px 0;color:#fff;">حل رقمي جديد لمساعدة سائقي الشاحنات</h2>
-                <p style="margin:0;color:#e6f0f7;">اكتشف PRO TRUCKER GPS Mini، وتواصل معنا لمعرفة التفاصيل وطريقة الشراء.</p>
-                <p style="font-weight:800;color:#fbd77b;">السعر: 100 درهم</p>
-                <a href="https://wa.me/212602948084?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20PRO%20TRUCKER%20GPS%20Mini" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;padding:10px 18px;border-radius:9px;background:#f5b735;color:#102b42;font-weight:700;">تواصل معنا عبر واتساب</a>
-            @endif
-        </div>
-        <div style="font-size:55px;">📍🚚</div>
+<section class="section" id="pro-trucker-ad" style="padding-top:8px;padding-bottom:18px;">
+    <div style="max-width:1100px;margin:auto;padding:26px 24px;border-radius:18px;background:linear-gradient(135deg,#102f4d,#17618a);color:#fff;box-shadow:0 12px 30px rgba(11,58,104,.16);">
+        <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 PRO TRUCKER – رفيق السائق المحترف</div>
+        @if(app()->getLocale() === 'en')
+            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Your Professional Driving Companion</h2>
+            <p style="margin:0 0 12px;color:#e6f0f7;">Are you a truck driver? Organize your trips, expenses and working hours with one practical digital tool.</p>
+            <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
+                <li>GPS and route opening through Google Maps</li>
+                <li>Record trips and distances</li>
+                <li>Track fuel and consumption</li>
+                <li>Record expenses and road fees</li>
+                <li>Record working and rest hours</li>
+                <li>Save your data and automatically export it to Excel when saved</li>
+            </ul>
+            <p style="color:#e6f0f7;">Available in four languages: Arabic, French, Spanish and English.</p>
+            <p style="color:#e6f0f7;">Your purchase includes the complete digital file via WhatsApp, the opportunity to try the product and test its functions, and user instructions.</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Price: 100 MAD</p>
+            <a href="https://wa.me/212602948084?text=Hello%2C%20I%20would%20like%20to%20order%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Order or ask via WhatsApp: +212 602 948 084</a>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Made by a professional driver, for professional drivers.</p>
+        @elseif(app()->getLocale() === 'fr')
+            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Votre compagnon de conduite professionnelle</h2>
+            <p style="margin:0 0 12px;color:#e6f0f7;">Vous êtes chauffeur routier ? Organisez facilement vos trajets, dépenses et heures de travail avec un seul outil numérique.</p>
+            <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
+                <li>GPS et ouverture des itinéraires via Google Maps</li>
+                <li>Enregistrement des trajets et des distances</li>
+                <li>Suivi du carburant et de sa consommation</li>
+                <li>Enregistrement des dépenses et des péages</li>
+                <li>Enregistrement des heures de travail et de repos</li>
+                <li>Sauvegarde des données et exportation automatique vers Excel à l’enregistrement</li>
+            </ul>
+            <p style="color:#e6f0f7;">Disponible en quatre langues : arabe, français, espagnol et anglais.</p>
+            <p style="color:#e6f0f7;">Votre achat comprend le fichier numérique complet envoyé par WhatsApp, la possibilité d’essayer le produit et de tester ses fonctions, ainsi que les instructions d’utilisation.</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Prix : 100 DH</p>
+            <a href="https://wa.me/212602948084?text=Bonjour%2C%20je%20souhaite%20commander%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Commander ou demander via WhatsApp : +212 602 948 084</a>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Créé par un chauffeur professionnel, pour les chauffeurs professionnels.</p>
+        @elseif(app()->getLocale() === 'es')
+            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Tu compañero de conducción profesional</h2>
+            <p style="margin:0 0 12px;color:#e6f0f7;">¿Eres camionero? Organiza fácilmente tus viajes, gastos y horas de trabajo con una sola herramienta digital.</p>
+            <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
+                <li>GPS y apertura de rutas mediante Google Maps</li>
+                <li>Registro de viajes y distancias</li>
+                <li>Seguimiento del combustible y su consumo</li>
+                <li>Registro de gastos y peajes</li>
+                <li>Registro de horas de trabajo y descanso</li>
+                <li>Guardado de datos y exportación automática a Excel al guardar</li>
+            </ul>
+            <p style="color:#e6f0f7;">Disponible en cuatro idiomas: árabe, francés, español e inglés.</p>
+            <p style="color:#e6f0f7;">La compra incluye el archivo digital completo por WhatsApp, la posibilidad de probar el producto y sus funciones, e instrucciones de uso.</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Precio: 100 MAD</p>
+            <a href="https://wa.me/212602948084?text=Hola%2C%20quiero%20pedir%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Pedir o consultar por WhatsApp: +212 602 948 084</a>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Creado por un conductor profesional, para conductores profesionales.</p>
+        @else
+            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – رفيق السائق المحترف</h2>
+            <p style="margin:0 0 12px;color:#e6f0f7;">هل أنت سائق شاحنة؟ هل تريد تنظيم رحلاتك ومصاريفك وساعات عملك بسهولة؟ اكتشف أداة رقمية تجمع لك أهم احتياجاتك في مكان واحد.</p>
+            <ul style="margin:12px 0;padding-right:22px;color:#e6f0f7;">
+                <li>🧭 GPS وفتح المسارات عبر Google Maps</li>
+                <li>📋 تسجيل الرحلات والمسافات</li>
+                <li>⛽ متابعة الوقود واستهلاكه</li>
+                <li>💰 تسجيل المصاريف والرسوم</li>
+                <li>⏱️ تسجيل ساعات العمل والراحة</li>
+                <li>📊 حفظ البيانات وتصديرها تلقائياً إلى Excel عند الحفظ</li>
+            </ul>
+            <p style="color:#e6f0f7;">🌍 متوفر بأربع لغات: العربية والفرنسية والإسبانية والإنجليزية.</p>
+            <p style="color:#e6f0f7;">📦 عند الشراء تحصل على الملف الرقمي الكامل عبر WhatsApp، وإمكانية تجربة المنتج واختبار وظائفه، وتعليمات الاستخدام.</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">💰 الثمن: 100 درهم فقط</p>
+            <a href="https://wa.me/212602948084?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20PRO%20TRUCKER" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">📲 للطلب والاستفسار عبر WhatsApp: +212 602 948 084</a>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">صُنع من طرف سائق محترف، من أجل السائقين المحترفين. ❤️</p>
+        @endif
     </div>
 </section>
 
