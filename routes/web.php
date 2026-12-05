@@ -4,7 +4,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     if (app()->getLocale() === 'en') {
-        return view('welcome-en-fixed');
+        // Serve the static English HTML directly to bypass Blade compilation.
+        $html = file_get_contents(resource_path('views/welcome-en-fixed.blade.php'));
+        return response($html, 200)->header('Content-Type', 'text/html; charset=UTF-8');
     }
 
     $galleryItems = \App\Models\GalleryItem::latest()->take(6)->get();
