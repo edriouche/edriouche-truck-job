@@ -1,10 +1,10 @@
 <?php
 
-use Illuminate\\Support\\Facades\\Route;
+use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     // Load the same recent gallery items for every homepage language.
-    $galleryItems = \\App\\Models\\GalleryItem::latest()->take(6)->get();
+    $galleryItems = \App\Models\GalleryItem::latest()->take(6)->get();
 
     if (app()->getLocale() === 'en') {
         // Keep the stable English HTML view, but render the gallery through Blade
