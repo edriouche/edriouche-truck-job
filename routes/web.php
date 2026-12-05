@@ -3,11 +3,12 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    $galleryItems = \App\Models\GalleryItem::latest()->take(6)->get();
+    if (app()->getLocale() === 'en') {
+        return view('welcome-en-fixed');
+    }
 
-    return app()->getLocale() === 'en'
-        ? view('welcome-en', compact('galleryItems'))
-        : view('welcome', compact('galleryItems'));
+    $galleryItems = \App\Models\GalleryItem::latest()->take(6)->get();
+    return view('welcome', compact('galleryItems'));
 });
 
 Route::get('/canada-jobs', function () { return view('canada-jobs'); });
