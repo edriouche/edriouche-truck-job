@@ -500,57 +500,11 @@
 
 
 
-<section class="section" id="pro-trucker-product" style="padding-top:18px;padding-bottom:18px;">
-    <div style="max-width:1100px;margin:auto;padding:30px 24px;border-radius:20px;background:linear-gradient(135deg,#102f4d,#17618a);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;box-shadow:0 12px 30px rgba(11,58,104,.16);">
-        <div style="flex:1 1 520px;">
-            <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 أداة رقمية للسائق المحترف</div>
-            @if(app()->getLocale() === 'fr')
-                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">Un outil pratique pour garder vos informations de transport organisées, du départ jusqu’à la fin du trajet.</p>
-                <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
-                    <li>Enregistrer les trajets, les dates et les détails des chargements.</li>
-                    <li>Suivre les distances et les dépenses de carburant.</li>
-                    <li>Noter les frais liés au voyage et au travail.</li>
-                    <li>Garder une trace des opérations d’entretien du camion.</li>
-                    <li>Consulter les informations du trajet pour mieux suivre les résultats.</li>
-                </ul>
-                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Produit numérique · Prix : 9,99 $</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Voir le produit et acheter – 9,99 $</a>
-            @elseif(app()->getLocale() === 'es')
-                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">Una herramienta práctica para mantener organizada la información del transporte, desde la salida hasta el final del viaje.</p>
-                <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
-                    <li>Registrar viajes, fechas y detalles de las cargas.</li>
-                    <li>Hacer seguimiento de distancias y gastos de combustible.</li>
-                    <li>Anotar los gastos relacionados con cada viaje y trabajo.</li>
-                    <li>Llevar un registro de las tareas de mantenimiento del camión.</li>
-                    <li>Consultar la información del viaje para seguir sus resultados.</li>
-                </ul>
-                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">Producto digital · Precio: 9,99 $</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">Ver el producto y comprar – 9,99 $</a>
-            @else
-                <h2 style="color:#fff;margin:12px 0 8px;font-size:28px;">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-                <p style="margin:0;color:#e6f0f7;">أداة عملية تساعد سائق الشاحنة على تنظيم معلومات العمل والرجوع إليها، من بداية الرحلة إلى نهايتها.</p>
-                <ul style="margin:12px 0;padding-right:22px;color:#e6f0f7;">
-                    <li>تسجيل الرحلات والتواريخ وتفاصيل الحمولات.</li>
-                    <li>متابعة المسافات ومصاريف الوقود.</li>
-                    <li>تدوين مصاريف الرحلة والعمل.</li>
-                    <li>الاحتفاظ بسجل لأعمال صيانة الشاحنة.</li>
-                    <li>مراجعة بيانات الرحلة لمتابعة نتائج العمل.</li>
-                </ul>
-                <p style="margin:8px 0 0;color:#fbd77b;font-weight:700;">منتج رقمي · السعر: 9.99 دولار</p>
-                <a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none;">اطّلع على المنتج واشترِ الآن – 9.99 دولار</a>
-            @endif
-        </div>
-        <div style="flex:0 1 190px;text-align:center;font-size:82px;line-height:1;">📊🚚</div>
-    </div>
-</section>
-
 <section class="section" id="pro-trucker-ad" style="padding-top:8px;padding-bottom:18px;">
     <div style="max-width:1100px;margin:auto;padding:26px 24px;border-radius:18px;background:linear-gradient(135deg,#102f4d,#17618a);color:#fff;box-shadow:0 12px 30px rgba(11,58,104,.16);">
-        <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 PRO TRUCKER – رفيق السائق المحترف</div>
+        <div style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px;">🚛 EDRIOUCHE PRO TRUCKER – Your professional driving companion</div>
         @if(app()->getLocale() === 'en')
-            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Your Professional Driving Companion</h2>
+            <h2 style="margin:12px 0 8px;color:#fff;">EDRIOUCHE PRO TRUCKER – Your Professional Driving Companion</h2>
             <p style="margin:0 0 12px;color:#e6f0f7;">Are you a truck driver? Organize your trips, expenses and working hours with one practical digital tool.</p>
             <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
                 <li>GPS and route opening through Google Maps</li>
@@ -562,11 +516,11 @@
             </ul>
             <p style="color:#e6f0f7;">Available in four languages: Arabic, French, Spanish and English.</p>
             <p style="color:#e6f0f7;">Your purchase includes the complete digital file via WhatsApp, the opportunity to try the product and test its functions, and user instructions.</p>
-            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Price: 100 MAD</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Price: 200 MAD</p>
             <a href="https://wa.me/212602948084?text=Hello%2C%20I%20would%20like%20to%20order%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Order or ask via WhatsApp: +212 602 948 084</a>
-            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Made by a professional driver, for professional drivers.</p>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">By Edriouche — built from real professional driving experience.</p>
         @elseif(app()->getLocale() === 'fr')
-            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Votre compagnon de conduite professionnelle</h2>
+            <h2 style="margin:12px 0 8px;color:#fff;">EDRIOUCHE PRO TRUCKER – Votre compagnon de conduite professionnelle</h2>
             <p style="margin:0 0 12px;color:#e6f0f7;">Vous êtes chauffeur routier ? Organisez facilement vos trajets, dépenses et heures de travail avec un seul outil numérique.</p>
             <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
                 <li>GPS et ouverture des itinéraires via Google Maps</li>
@@ -578,11 +532,11 @@
             </ul>
             <p style="color:#e6f0f7;">Disponible en quatre langues : arabe, français, espagnol et anglais.</p>
             <p style="color:#e6f0f7;">Votre achat comprend le fichier numérique complet envoyé par WhatsApp, la possibilité d’essayer le produit et de tester ses fonctions, ainsi que les instructions d’utilisation.</p>
-            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Prix : 100 DH</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Prix : 200 DH</p>
             <a href="https://wa.me/212602948084?text=Bonjour%2C%20je%20souhaite%20commander%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Commander ou demander via WhatsApp : +212 602 948 084</a>
-            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Créé par un chauffeur professionnel, pour les chauffeurs professionnels.</p>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Par Edriouche — conçu à partir d’une expérience réelle de conduite professionnelle.</p>
         @elseif(app()->getLocale() === 'es')
-            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – Tu compañero de conducción profesional</h2>
+            <h2 style="margin:12px 0 8px;color:#fff;">EDRIOUCHE PRO TRUCKER – Tu compañero de conducción profesional</h2>
             <p style="margin:0 0 12px;color:#e6f0f7;">¿Eres camionero? Organiza fácilmente tus viajes, gastos y horas de trabajo con una sola herramienta digital.</p>
             <ul style="margin:12px 0;padding-left:22px;color:#e6f0f7;">
                 <li>GPS y apertura de rutas mediante Google Maps</li>
@@ -594,11 +548,11 @@
             </ul>
             <p style="color:#e6f0f7;">Disponible en cuatro idiomas: árabe, francés, español e inglés.</p>
             <p style="color:#e6f0f7;">La compra incluye el archivo digital completo por WhatsApp, la posibilidad de probar el producto y sus funciones, e instrucciones de uso.</p>
-            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Precio: 100 MAD</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">Precio: 200 MAD</p>
             <a href="https://wa.me/212602948084?text=Hola%2C%20quiero%20pedir%20PRO%20TRUCKER." target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">Pedir o consultar por WhatsApp: +212 602 948 084</a>
-            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Creado por un conductor profesional, para conductores profesionales.</p>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">Por Edriouche — creado desde la experiencia real de conducción profesional.</p>
         @else
-            <h2 style="margin:12px 0 8px;color:#fff;">PRO TRUCKER – رفيق السائق المحترف</h2>
+            <h2 style="margin:12px 0 8px;color:#fff;">EDRIOUCHE PRO TRUCKER – رفيق السائق المحترف</h2>
             <p style="margin:0 0 12px;color:#e6f0f7;">هل أنت سائق شاحنة؟ هل تريد تنظيم رحلاتك ومصاريفك وساعات عملك بسهولة؟ اكتشف أداة رقمية تجمع لك أهم احتياجاتك في مكان واحد.</p>
             <ul style="margin:12px 0;padding-right:22px;color:#e6f0f7;">
                 <li>🧭 GPS وفتح المسارات عبر Google Maps</li>
@@ -610,9 +564,9 @@
             </ul>
             <p style="color:#e6f0f7;">🌍 متوفر بأربع لغات: العربية والفرنسية والإسبانية والإنجليزية.</p>
             <p style="color:#e6f0f7;">📦 عند الشراء تحصل على الملف الرقمي الكامل عبر WhatsApp، وإمكانية تجربة المنتج واختبار وظائفه، وتعليمات الاستخدام.</p>
-            <p style="font-weight:800;color:#fbd77b;font-size:20px;">💰 الثمن: 100 درهم فقط</p>
+            <p style="font-weight:800;color:#fbd77b;font-size:20px;">💰 الثمن: 200 درهم</p>
             <a href="https://wa.me/212602948084?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20PRO%20TRUCKER" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;padding:12px 22px;border-radius:10px;background:#25D366;color:#073b25;font-weight:800;text-decoration:none;">📲 للطلب والاستفسار عبر WhatsApp: +212 602 948 084</a>
-            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">صُنع من طرف سائق محترف، من أجل السائقين المحترفين. ❤️</p>
+            <p style="margin:14px 0 0;color:#fbd77b;font-weight:700;">EDRIOUCHE — من تجربة الطريق إلى خدمة السائق المحترف. ❤️</p>
         @endif
     </div>
 </section>
