@@ -99,22 +99,6 @@ a{color:#075da8}nav a{padding:10px 14px;border:1px solid #cbd7e2;border-radius:8
 </nav>
 
 
-<section class="section" id="pro-trucker-product" style="margin:24px auto;padding:30px 24px;border-radius:20px;background:linear-gradient(135deg,#102f4d,#17618a);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;box-shadow:0 12px 30px rgba(11,58,104,.16);">
-<div style="flex:1 1 520px">
-<span style="display:inline-block;background:#f5b735;color:#102b42;padding:5px 12px;border-radius:30px;font-weight:800;font-size:13px">🚛 Digital tool for professional drivers</span>
-<h2 style="color:#fff;margin:12px 0 8px;font-size:28px">PRO TRUCKER – International Trip &amp; Load Manager</h2>
-<p style="margin:0;color:#e6f0f7">A practical tool to keep your transport work information organized, from the start of a trip to its completion.</p>
-<ul style="margin:12px 0;padding-left:22px;color:#e6f0f7">
-<li>Record trips, dates and load details.</li>
-<li>Track distances and fuel expenses.</li>
-<li>Write down trip-related and work expenses.</li>
-<li>Keep a record of truck maintenance tasks.</li>
-<li>Review trip information to follow your work results.</li>
-</ul>
-<p style="margin:8px 0 0;color:#fbd77b;font-weight:700">Digital product · Price: $9.99</p>
-<a href="https://edriouche.gumroad.com/l/vxorwq" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#f5b735;color:#102b42;font-weight:800;text-decoration:none">VIEW PRODUCT &amp; BUY – $9.99</a>
-</div><div style="flex:0 1 190px;text-align:center;font-size:82px;line-height:1">📊🚚</div>
-</section>
 
 <section class="academy-feature">
 <a class="academy-feature-link" href="/training" aria-label="Explore the Professional Driver Academy">
