@@ -501,6 +501,150 @@
 
 
 
+
+<section class="section academy-feature">
+    <a class="academy-feature-link" href="/training" aria-label="Open the Professional Driver Academy">
+        <img src="{{ asset('images/academy-training-banner.svg') }}" alt="شاحنة أوروبية داخل مركز تدريب مهني مع مدرب وسائق يتعلمان فحص الشاحنة">
+        <div class="academy-feature-copy">
+            @if(app()->getLocale() === 'es')
+                <span class="academy-kicker">🎓 Formación profesional</span>
+                <h2>Academia del Conductor Profesional</h2>
+                <p>Aprende seguridad vial, inspección mecánica y habilidades prácticas para tu carrera.</p>
+                <span class="academy-cta">Explorar la academia →</span>
+            @elseif(app()->getLocale() === 'fr')
+                <span class="academy-kicker">🎓 Formation professionnelle</span>
+                <h2>Académie du Conducteur Professionnel</h2>
+                <p>Développez vos compétences en sécurité, inspection mécanique et conduite professionnelle.</p>
+                <span class="academy-cta">Découvrir l’académie →</span>
+            @else
+                <span class="academy-kicker">🎓 التكوين المهني المستمر</span>
+                <h2>أكاديمية السائق المحترف</h2>
+                <p>طوّر مهاراتك في السلامة الطرقية، والفحص الميكانيكي، والقيادة المهنية.</p>
+                <span class="academy-cta">اكتشف الأكاديمية ←</span>
+            @endif
+        </div>
+    </a>
+</section>
+
+    @include('partials.home-gallery')
+
+<section class="section" style="padding-top:10px;">
+    <div class="section-title">
+        @if(app()->getLocale() === 'es')
+            <h2>🎯 ¿Qué buscas?</h2>
+            <p>Accede directamente a la información que necesitas.</p>
+        @elseif(app()->getLocale() === 'fr')
+            <h2>🎯 Que cherchez-vous ?</h2>
+            <p>Accédez directement aux informations dont vous avez besoin.</p>
+        @else
+            <h2>🎯 ماذا تبحث؟</h2>
+            <p>توجه مباشرة إلى المعلومة التي تحتاجها.</p>
+        @endif
+    </div>
+
+    <div class="cards">
+        @if(app()->getLocale() === 'es')
+        <div class="card">
+            <div class="icon">💼</div>
+            <h3>Trabajo y empresas</h3>
+            <a href="/morocco-transport-training">🇲🇦 Transporte y formación en Marruecos</a><br>
+            <a href="/youth-drivers-morocco">👨‍🎓 Jóvenes conductores — inicio profesional</a><br>
+            <a href="/companies">🇲🇦 Ofertas de trabajo en Marruecos</a><br>
+            <a href="/spain-jobs">🇪🇸 Ofertas de trabajo en España</a><br>
+            <a href="/europe-jobs">🇪🇺 Ofertas para conductores en Europa</a><br>
+<a href="/canada-jobs">🇨🇦 Trabajo de camionero en Canadá</a><br>
+            <a href="/for-companies">🤝 Para empresas y empleadores — Publica tus ofertas de empleo</a>
+        </div>
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Formación y reglas</h3>
+            <a href="/training">🎓 Academia del Conductor Profesional</a><br>
+            <a href="/spain-law">⚖️ Ley del transporte en España</a><br>
+            <a href="/cap-code95-spain">🇪🇺 CAP / Code 95 — Polonia, Lituania y trabajo en España</a><br>
+            <a href="/professional-driver-card">🇲🇦 Tarjeta profesional del conductor en Marruecos</a><br>
+            <a href="/open-letter" style="display:inline-block;padding:12px 22px;background:linear-gradient(135deg,#8b6914,#d4af37,#8b6914);color:white;border:2px solid #f5d76e;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.25);font-weight:bold;text-decoration:none;margin:8px;">📜 رسالة مفتوحة إلى وزارة النقل واللوجستيك</a><br>
+            <a href="/europe-rules">📚 Reglas del transporte en Europa</a><br>
+            <a href="/tachograph-guide">🧭 Guía del conductor marroquí en Europa</a>
+        </div>
+        <div class="card">
+            <div class="icon">📄</div>
+            <h3>Documentos y herramientas</h3>
+            <a href="/driver-documents">📄 Documentos del conductor</a><br>
+            <a href="/europe-documents">🌍 Documentos para Europa</a><br>
+            <a href="/cmr">📄 Transporte internacional — CMR</a><br>
+            <a href="/cv-builder">📝 Crear CV</a><br>
+            <a href="/truck-checklist">🚛 Inspección del camión</a>
+        </div>
+
+        @elseif(app()->getLocale() === 'fr')
+        <div class="card">
+            <div class="icon">💼</div>
+            <h3>Emploi et entreprises</h3>
+            <a href="/morocco-transport-training">🇲🇦 Transport et formation au Maroc</a><br>
+            <a href="/youth-drivers-morocco">👨‍🎓 Jeunes conducteurs — début professionnel</a><br>
+            <a href="/companies">🇲🇦 Offres d’emploi au Maroc</a><br>
+            <a href="/spain-jobs">🇪🇸 Offres d’emploi en Espagne</a><br>
+            <a href="/europe-jobs">🇪🇺 Offres pour conducteurs en Europe</a><br>
+<a href="/canada-jobs">🇨🇦 Travail de chauffeur routier au Canada</a><br>
+            <a href="/for-companies">🤝 Pour les entreprises et employeurs — Publiez vos offres d’emploi</a>
+        </div>
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Formation et règles</h3>
+            <a href="/training">🎓 Académie du Conducteur Professionnel</a><br>
+            <a href="/spain-law">⚖️ Loi du transport en Espagne</a><br>
+            <a href="/cap-code95-spain">🇪🇺 CAP / Code 95 — Pologne, Lituanie et travail en Espagne</a><br>
+            <a href="/professional-driver-card">🇲🇦 Carte professionnelle du conducteur au Maroc</a><br>
+            <a href="/open-letter" style="display:inline-block;padding:12px 22px;background:linear-gradient(135deg,#8b6914,#d4af37,#8b6914);color:white;border:2px solid #f5d76e;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.25);font-weight:bold;text-decoration:none;margin:8px;">📜 رسالة مفتوحة إلى وزارة النقل واللوجستيك</a><br>
+            <a href="/europe-rules">📚 Règles du transport en Europe</a><br>
+            <a href="/tachograph-guide">🧭 Guide du conducteur marocain en Europe</a>
+        </div>
+        <div class="card">
+            <div class="icon">📄</div>
+            <h3>Documents et outils</h3>
+            <a href="/driver-documents">📄 Documents du conducteur</a><br>
+            <a href="/europe-documents">🌍 Documents pour l’Europe</a><br>
+            <a href="/cmr">📄 Transport international — CMR</a><br>
+            <a href="/cv-builder">📝 Créer un CV</a><br>
+            <a href="/truck-checklist">🚛 Inspection du camion</a>
+        </div>
+
+        @else
+        <div class="card">
+            <div class="icon">💼</div>
+            <h3>العمل والشركات</h3>
+            <a href="/morocco-transport-training">🇲🇦 النقل والتكوين بالمغرب</a><br>
+            <a href="/youth-drivers-morocco">👨‍🎓 الشباب السائقون — بداية المسار المهني</a><br>
+            <a href="/companies">🇲🇦 عروض العمل في المغرب</a><br>
+            <a href="/spain-jobs">🇪🇸 عروض العمل في إسبانيا</a><br>
+            <a href="/europe-jobs">🇪🇺 فرص سائقي الشاحنات في أوروبا</a><br>
+<a href="/canada-jobs">🇨🇦 العمل في كندا لسائقي الشاحنات</a><br>
+            <a href="/for-companies">🤝 للشركات وأصحاب العمل — انشر فرص العمل</a>
+        </div>
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>التكوين والقواعد</h3>
+            <a href="/training">🎓 أكاديمية السائق المحترف</a><br>
+            <a href="/spain-law">⚖️ قانون النقل في إسبانيا</a><br>
+            <a href="/cap-code95-spain">🇪🇺 CAP / Code 95 — بولونيا وليتوانيا والعمل في إسبانيا</a><br>
+            <a href="/professional-driver-card">🇲🇦 البطاقة المهنية للسائق المغربي</a><br>
+            <a href="/open-letter" style="display:inline-block;padding:12px 22px;background:linear-gradient(135deg,#8b6914,#d4af37,#8b6914);color:white;border:2px solid #f5d76e;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.25);font-weight:bold;text-decoration:none;margin:8px;">📜 رسالة مفتوحة إلى وزارة النقل واللوجستيك</a><br>
+            <a href="/europe-rules">📚 قواعد النقل في أوروبا</a><br>
+            <a href="/tachograph-guide">🧭 بوصلة السائق المغربي في أوروبا</a>
+        </div>
+        <div class="card">
+            <div class="icon">📄</div>
+            <h3>الوثائق والأدوات</h3>
+            <a href="/driver-documents">📄 وثائق السائق</a><br>
+            <a href="/europe-documents">🌍 وثائق أوروبا</a><br>
+            <a href="/cmr">📄 النقل الدولي — CMR</a><br>
+            <a href="/cv-builder">📝 إنشاء CV</a><br>
+            <a href="/truck-checklist">🚛 فحص الشاحنة</a><br>
+            <a href="/constat-amiable">🤝 المعاينة الودية</a>
+        </div>
+        @endif
+    </div>
+</section>
 <section class="section">
 
     <div class="story">
