@@ -197,13 +197,26 @@ footer{text-align:center;padding:25px;color:#666}
 <a class="button" href="https://espsolutions.eu/unete-al-equipo/" target="_blank" rel="noopener">Company recruitment page</a>
 <a class="button" href="https://es.linkedin.com/jobs/view/conductor-a-de-cami%C3%B3n-internacional-c%2Be-at-esp-solutions-group-4472794383" target="_blank" rel="noopener">Specific job advert</a>
 </div>
+
+<!-- Official SEF vacancies checked 7 December 2026; separate offer IDs and salary bases are stated explicitly. -->
 <div class="card">
-<h2>🟢 Servicio Regional de Empleo y Formación (SEF) — C+E driver</h2>
-<p><strong>Open until 2 December 2026</strong></p>
-<p>📍 Lorquí, Murcia — 2 positions, regional supermarket deliveries. Gross salary €2,100/month in 12 payments. Full-time temporary contract with possible permanent conversion.</p>
-<p>Requirements: C+E, valid CAP and digital tachograph card; 12 months’ experience is an advantage. Applicants must be registered with an employment office in Spain. Candidates registered outside Murcia but within Spain may email their CV to sef-molina-seleccion@carm.es. Not an overseas recruitment offer.</p>
-<a class="button" href="https://sefoficinavirtual.carm.es/sefoficinavirtual/public/oferta/detalle-oferta.xhtml?faces-redirect=true&amp;id=58191" target="_blank" rel="noopener">Official SEF listing</a>
+<h2>🟢 SEF — 10 international refrigerated articulated-lorry drivers</h2>
+<p><strong>Official SEF offer 142026006831 · checked 7 December 2026</strong></p>
+<p>📍 Puerto Lumbreras, Murcia. International refrigerated routes connecting Murcia, Denmark and Sweden. 10 vacancies.</p>
+<p>Requirements: valid C+E licence, Driver CPC/CAP and tachograph card; at least 2 years driving articulated vehicles. Permanent contract, full-time. Trips last 9–11 days. Salary: €2,800–€3,300 net per month. Accommodation is not provided; travel to the base is normally at the driver's expense.</p>
+<p>Important: applicants must already have the right to work in Spain. The advert does not confirm recruitment from abroad or work-permit sponsorship. Deadline: 20 December 2026, 23:59.</p>
+<p>Applications: email your CV to sef-lorca-seleccion@carm.es and copy sef-eures@carm.es. Include offer number 142026006831 in the subject.</p>
+<a class="button" href="https://sefoficinavirtual.carm.es/sefoficinavirtual/public/oferta/detalle-oferta.xhtml?faces-redirect=true&amp;id=58661" target="_blank" rel="noopener">Open official SEF advert</a>
 </div>
+<div class="card">
+<h2>🟢 SEF — 1 international TIR truck driver</h2>
+<p><strong>Official SEF offer 142026006821 · checked 7 December 2026</strong></p>
+<p>📍 Puerto Lumbreras, Murcia. Murcia–Denmark–Sweden route. 1 vacancy.</p>
+<p>Requirements: C+E, valid CAP and digital tachograph card. Two years' refrigerated-trailer experience is valued. Permanent full-time contract; trips last 9–11 days. Salary: €3,500 gross. Accommodation is not provided; travel to the base is at the worker's expense.</p>
+<p>Applicants must be registered with an employment office in Spain. No overseas recruitment or work-permit sponsorship is stated. Deadline: 10 December 2026, 23:59.</p>
+<a class="button" href="https://sefoficinavirtual.carm.es/sefoficinavirtual/public/oferta/detalle-oferta.xhtml?faces-redirect=true&amp;id=58651" target="_blank" rel="noopener">Open official SEF advert</a>
+</div>
+
 <div class="hero">
 <h2>🇪🇸 Official resources for drivers</h2>
 <p>Where possible, we rely on official sources rather than intermediaries or unknown accounts.</p>
