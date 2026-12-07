@@ -248,11 +248,11 @@
     </div>
 
 
-    <!-- LATEST VERIFIED MOROCCO DRIVER OFFERS -->
+    <!-- LATEST PUBLISHED MOROCCO DRIVER LISTINGS -->
 <div class="container" style="margin-top:35px;">
 <div class="intro">
-<h2>🇲🇦 إعلانات توظيف منشورة لسائقي الشاحنات في المغرب</h2>
-<p>آخر مراجعة تحريرية: 2 ديسمبر 2026. الإعلانات أدناه مصادر للبحث وليست تأكيداً لشواغر مفتوحة؛ تحقق مباشرة من الشركة قبل إرسال الوثائق أو السفر.</p>
+<h2>{{ app()->getLocale() === 'ar' ? '🇲🇦 إعلانات منشورة لسائقي الشاحنات في المغرب' : (app()->getLocale() === 'fr' ? '🇲🇦 Annonces publiées pour les chauffeurs routiers au Maroc' : (app()->getLocale() === 'es' ? '🇲🇦 Anuncios publicados para conductores de camión en Marruecos' : '🇲🇦 Published truck driver listings in Morocco')) }}</h2>
+<p>{{ app()->getLocale() === 'ar' ? 'آخر مراجعة تحريرية: 7 ديسمبر 2026. هذه مراجعة للمحتوى فقط وليست تأكيداً بأن الوظائف ما زالت شاغرة. تحقق مباشرة من الشركة قبل إرسال الوثائق أو السفر.' : (app()->getLocale() === 'fr' ? 'Dernière révision éditoriale : 7 décembre 2026. Cette date concerne le contenu de la page et ne confirme pas que les postes sont toujours vacants. Vérifiez directement auprès de l’entreprise avant d’envoyer des documents ou de voyager.' : (app()->getLocale() === 'es' ? 'Última revisión editorial: 7 de diciembre de 2026. Esta fecha se refiere al contenido de la página y no confirma que las vacantes sigan disponibles. Verifique directamente con la empresa antes de enviar documentos o viajar.' : 'Last editorial review: 7 December 2026. This date refers to the page content only and does not confirm that vacancies are still open. Verify directly with the employer before sending documents or travelling.')) }}</p>
 </div>
 <div class="job">
 <span class="badge">المغرب</span>
