@@ -112,6 +112,25 @@ a{color:#075da8}nav a{padding:10px 14px;border:1px solid #cbd7e2;border-radius:8
 </a>
 </section>
 
+
+<section class="pro-trucker">
+<style>
+.pro-trucker{margin:30px 0;padding:28px;border-radius:18px;background:linear-gradient(135deg,#092f50,#145b91);color:#fff}.pro-trucker h2{text-align:center;color:#fff;margin:8px 0}.pro-trucker>p{text-align:center;color:#e5eef8}.pro-trucker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.pro-trucker-card{background:#fff;color:#172033;padding:16px;border-radius:12px}.pro-trucker-card h3{font-size:17px;color:#0b3a68;margin:0 0 6px}.pro-trucker-card p{font-size:14px;color:#526174;margin:0}.pro-trucker-price{display:inline-block;background:#fbbf24;color:#172033;padding:7px 15px;border-radius:25px;font-weight:bold}.pro-trucker-foot{text-align:center;margin-top:20px;color:#e5eef8;font-size:14px}@media(max-width:650px){.pro-trucker-grid{grid-template-columns:1fr 1fr}}@media(max-width:460px){.pro-trucker-grid{grid-template-columns:1fr}.pro-trucker{padding:18px}}
+</style>
+<span class="academy-kicker">🚛 Digital tool for professional drivers</span>
+<h2>EDRIOUCHE PRO TRUCKER</h2>
+<p>Your mobile companion for organizing trips, expenses, fuel, working and rest time, and driver and truck documents.</p>
+<div class="pro-trucker-grid">
+<div class="pro-trucker-card"><h3>🗺️ GPS and navigation</h3><p>Check your current location and open routes with Google Maps.</p></div>
+<div class="pro-trucker-card"><h3>🧾 Trip records</h3><p>Save departure, destination, dates and trip information in one place.</p></div>
+<div class="pro-trucker-card"><h3>⛽ Fuel and expenses</h3><p>Record fuel, tolls, truck parking and other road expenses.</p></div>
+<div class="pro-trucker-card"><h3>⏱️ Automatic time tracking</h3><p>A timer helps track working time, rest periods and trip duration according to how it is operated.</p></div>
+<div class="pro-trucker-card"><h3>📅 Document expiry tracking</h3><p>Record expiry dates for the driving licence, professional card, vehicle inspection, insurance and other documents, and follow available reminders.</p></div>
+<div class="pro-trucker-card"><h3>📊 Excel export</h3><p>Save and review trip and expense information in Excel files.</p></div>
+</div>
+<div class="pro-trucker-foot"><strong>Available in four languages:</strong> Arabic, French, Spanish and English.<p><span class="pro-trucker-price">Planned price: 200 DH</span></p><p>Full version delivered via WhatsApp under the sales terms.</p><p>The app is an organizational aid. It does not replace an official tachograph or legally required driving and rest records. Maps and location features require an Internet connection.</p></div>
+</section>
+
     <!-- Gallery temporarily disabled on English homepage while fixing its Blade compilation error. -->
 
 <section class="founder">
