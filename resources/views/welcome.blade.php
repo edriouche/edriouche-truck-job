@@ -526,6 +526,43 @@
     </a>
 </section>
 
+
+<section class="section" id="pro-trucker">
+<style>
+.pro-trucker-panel{background:linear-gradient(135deg,#092f50,#145b91);color:#fff;border-radius:22px;padding:32px;box-shadow:0 12px 30px rgba(11,58,104,.14)}.pro-trucker-panel h2{color:#fff;text-align:center;font-size:30px;margin:8px 0}.pro-trucker-lead{text-align:center;color:#e5eef8;max-width:850px;margin:0 auto 24px}.pro-trucker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.pro-trucker-feature{background:#fff;color:#172033;border-radius:14px;padding:17px}.pro-trucker-feature h3{margin:0 0 6px;color:#0b3a68;font-size:17px}.pro-trucker-feature p{margin:0;color:#526174;font-size:14px}.pro-trucker-bottom{text-align:center;margin-top:22px;color:#e5eef8}.pro-trucker-price{display:inline-block;background:#fbbf24;color:#172033;padding:7px 16px;border-radius:30px;font-weight:800;margin:8px}.pro-trucker-note{font-size:13px;color:#dbeafe;max-width:850px;margin:12px auto 0}@media(max-width:760px){.pro-trucker-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pro-trucker-panel{padding:24px 16px}}@media(max-width:480px){.pro-trucker-grid{grid-template-columns:1fr}.pro-trucker-panel h2{font-size:24px}}
+</style>
+<div class="pro-trucker-panel">
+@if(app()->getLocale() === 'es')
+<span class="academy-kicker">🚛 Herramienta digital para conductores</span><h2>EDRIOUCHE PRO TRUCKER</h2><p class="pro-trucker-lead">Tu compañero digital para organizar viajes, gastos, combustible, horas de trabajo y documentos desde el móvil.</p>
+@elseif(app()->getLocale() === 'fr')
+<span class="academy-kicker">🚛 Outil numérique pour conducteurs</span><h2>EDRIOUCHE PRO TRUCKER</h2><p class="pro-trucker-lead">Votre compagnon numérique pour organiser les trajets, les dépenses, le carburant, les heures de travail et les documents depuis votre téléphone.</p>
+@else
+<span class="academy-kicker">🚛 أداة رقمية للسائق المهني</span><h2>EDRIOUCHE PRO TRUCKER</h2><p class="pro-trucker-lead">رفيقك الرقمي لتنظيم الرحلات والمصاريف والوقود وساعات العمل والراحة ومتابعة وثائق السائق والشاحنة من الهاتف.</p>
+@endif
+<div class="pro-trucker-grid">
+@if(app()->getLocale() === 'es')
+<div class="pro-trucker-feature"><h3>🗺️ GPS y navegación</h3><p>Consulta tu ubicación y abre rutas con Google Maps.</p></div><div class="pro-trucker-feature"><h3>🧾 Registro de viajes</h3><p>Guarda origen, destino, fechas e información de tus viajes.</p></div><div class="pro-trucker-feature"><h3>⛽ Gastos y combustible</h3><p>Registra combustible, peajes, aparcamiento y otros gastos.</p></div><div class="pro-trucker-feature"><h3>⏱️ Cálculo automático del tiempo</h3><p>Temporizador para seguir el tiempo de trabajo, descanso y duración del viaje.</p></div><div class="pro-trucker-feature"><h3>📅 Vencimiento de documentos</h3><p>Registra la caducidad del permiso, tarjeta profesional, inspección técnica, seguro y otros documentos; consulta los avisos disponibles.</p></div><div class="pro-trucker-feature"><h3>📊 Exportación a Excel</h3><p>Conserva y revisa los datos de viajes y gastos mediante archivos Excel.</p></div>
+@elseif(app()->getLocale() === 'fr')
+<div class="pro-trucker-feature"><h3>🗺️ GPS et navigation</h3><p>Consultez votre position et ouvrez les itinéraires avec Google Maps.</p></div><div class="pro-trucker-feature"><h3>🧾 Suivi des trajets</h3><p>Enregistrez le départ, la destination, les dates et les informations des trajets.</p></div><div class="pro-trucker-feature"><h3>⛽ Carburant et dépenses</h3><p>Notez le carburant, les péages, le stationnement et les autres frais.</p></div><div class="pro-trucker-feature"><h3>⏱️ Calcul automatique du temps</h3><p>Un minuteur aide à suivre le temps de travail, de repos et la durée des trajets.</p></div><div class="pro-trucker-feature"><h3>📅 Échéance des documents</h3><p>Enregistrez les dates d’expiration du permis, de la carte professionnelle, du contrôle technique, de l’assurance et d’autres documents.</p></div><div class="pro-trucker-feature"><h3>📊 Exportation Excel</h3><p>Conservez et consultez les données des trajets et dépenses dans des fichiers Excel.</p></div>
+@else
+<div class="pro-trucker-feature"><h3>🗺️ تحديد الموقع والملاحة</h3><p>معرفة موقعك الحالي وفتح المسارات عبر Google Maps.</p></div><div class="pro-trucker-feature"><h3>🧾 سجل الرحلات</h3><p>تسجيل نقطة الانطلاق والوجهة والتاريخ ومعلومات الرحلات.</p></div><div class="pro-trucker-feature"><h3>⛽ الوقود ومصاريف الطريق</h3><p>تسجيل الوقود ورسوم الطرق ومواقف الشاحنات والمصاريف الأخرى.</p></div><div class="pro-trucker-feature"><h3>⏱️ الحساب الأوتوماتيكي للساعات</h3><p>مؤقت لمتابعة ساعات العمل والراحة ومدة الرحلة وفق طريقة تشغيله واستعمال السائق.</p></div><div class="pro-trucker-feature"><h3>📅 متابعة انتهاء صلاحية الوثائق</h3><p>تسجيل تواريخ انتهاء رخصة السياقة والبطاقة المهنية والفحص التقني والتأمين وغيرها، ومتابعة التنبيهات المتاحة.</p></div><div class="pro-trucker-feature"><h3>📊 تصدير Excel</h3><p>حفظ بيانات الرحلات والمصاريف ومراجعتها لاحقاً في ملفات Excel.</p></div>
+@endif
+</div>
+<div class="pro-trucker-bottom">
+@if(app()->getLocale() === 'es')
+<strong>Disponible en cuatro idiomas:</strong> árabe, francés, español e inglés.<div class="pro-trucker-price">Precio previsto: 200 DH</div><p>Entrega de la versión completa mediante WhatsApp, según las condiciones de venta.</p>
+@elseif(app()->getLocale() === 'fr')
+<strong>Disponible en quatre langues :</strong> arabe, français, espagnol et anglais.<div class="pro-trucker-price">Prix prévu : 200 DH</div><p>Envoi de la version complète par WhatsApp, selon les conditions de vente.</p>
+@else
+<strong>متوفر بأربع لغات:</strong> العربية والفرنسية والإسبانية والإنجليزية.<div class="pro-trucker-price">السعر المقترح: 200 درهم</div><p>تسليم النسخة الكاملة عبر WhatsApp وفق شروط البيع.</p>
+@endif
+<p class="pro-trucker-note">
+@if(app()->getLocale() === 'es')La aplicación es una herramienta de organización personal. No sustituye al tacógrafo oficial ni a los registros legales de conducción y descanso. Las funciones de mapas y ubicación necesitan Internet.
+@elseif(app()->getLocale() === 'fr')L’application est un outil d’organisation personnelle. Elle ne remplace pas le tachygraphe officiel ni les registres légaux de conduite et de repos. Les fonctions de cartes et de localisation nécessitent Internet.
+@else التطبيق أداة مساعدة للتنظيم الشخصي، ولا يعوّض التاكوغراف الرسمي أو أجهزة وسجلات القيادة والراحة القانونية. بعض الوظائف مثل الخرائط وتحديد الموقع تحتاج إلى الإنترنت.
+@endif
+</p></div></div></section>
+
     @include('partials.home-gallery')
 
 <section class="section" style="padding-top:10px;">
